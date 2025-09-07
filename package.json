@@ -1,0 +1,28 @@
+{
+  "name": "mingsha-game-airplane",
+  "version": "2.0.0",
+  "description": "A modern airplane shooting game built with vanilla JavaScript",
+  "main": "src/main.js",
+  "type": "module",
+  "scripts": {
+    "dev": "python3 -m http.server 8000",
+    "build": "mkdir -p dist && cp -r assets dist/ && cp -r src/* dist/ && cp index.html dist/ && sed -i '' 's|src/||g' dist/index.html",
+    "clean": "rm -rf dist",
+    "start": "npm run build && npm run dev"
+  },
+  "keywords": [
+    "game",
+    "airplane",
+    "shooting",
+    "javascript",
+    "canvas",
+    "html5"
+  ],
+  "author": "Mingsha Team",
+  "license": "MIT",
+  "devDependencies": {},
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mingsha/mingsha-game-airplane.git"
+  }
+}
